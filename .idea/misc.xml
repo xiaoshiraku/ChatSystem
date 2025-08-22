@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ExternalStorageConfigurationManager" enabled="true" />
+  <component name="MavenProjectsManager">
+    <option name="originalFiles">
+      <list>
+        <option value="$PROJECT_DIR$/pom.xml" />
+      </list>
+    </option>
+    <option name="ignoredFiles">
+      <set>
+        <option value="$PROJECT_DIR$/common/common-core/pom.xml" />
+        <option value="$PROJECT_DIR$/common/common-security/pom.xml" />
+        <option value="$PROJECT_DIR$/common/common-swagger/pom.xml" />
+        <option value="$PROJECT_DIR$/infrastructure/api-gateway/pom.xml" />
+        <option value="$PROJECT_DIR$/infrastructure/config-center/pom.xml" />
+        <option value="$PROJECT_DIR$/infrastructure/service-registry/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/elasticsearch-config/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/mysql-config/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/redis-config/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/rocketmq-config/pom.xml" />
+        <option value="$PROJECT_DIR$/middleware-config/zookeeper-config/pom.xml" />
+        <option value="$PROJECT_DIR$/services/pom.xml" />
+        <option value="$PROJECT_DIR$/utils/elasticsearch-utils/pom.xml" />
+        <option value="$PROJECT_DIR$/utils/netty-utils/pom.xml" />
+        <option value="$PROJECT_DIR$/utils/pom.xml" />
+        <option value="$PROJECT_DIR$/utils/redis-utils/pom.xml" />
+        <option value="$PROJECT_DIR$/utils/rocketmq-utils/pom.xml" />
+      </set>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" languageLevel="JDK_1_8" default="true" project-jdk-name="1.8" project-jdk-type="JavaSDK">
+    <output url="file://$PROJECT_DIR$/out" />
+  </component>
+</project>

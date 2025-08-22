@@ -1,0 +1,12 @@
+server:
+  port: 8087
+spring:
+  application:
+    name: search-service # 服务注册中心自身名称
+
+# Zookeeper配置
+zookeeper:
+  address: localhost:2181 # Zookeeper集群地址，多个用逗号分隔
+  sessionTimeout: 5000 # 会话超时时间
+  connectionTimeout: 3000 # 连接超时时间
+  basePath: /server

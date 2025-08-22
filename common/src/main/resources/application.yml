@@ -1,0 +1,8 @@
+# Zookeeper配置
+zookeeper:
+  address: localhost:2181 # Zookeeper集群地址，多个用逗号分隔
+  sessionTimeout: 5000 # 会话超时时间
+  connectionTimeout: 3000 # 连接超时时间
+
+server:
+  port: 8082

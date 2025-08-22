@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="group-service" />
+        <module name="common" />
+        <module name="infrastructure" />
+        <module name="search-service" />
+        <module name="chat-service" />
+        <module name="user-service" />
+        <module name="id-generator-service" />
+        <module name="launcher" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="api-gateway" target="1.8" />
+      <module name="common-core" target="1.8" />
+      <module name="common-security" target="1.8" />
+      <module name="common-swagger" target="1.8" />
+      <module name="config-center" target="1.8" />
+      <module name="elasticsearch-config" target="1.8" />
+      <module name="elasticsearch-utils" target="1.8" />
+      <module name="middleware-config" target="1.8" />
+      <module name="mysql-config" target="1.8" />
+      <module name="netty-utils" target="1.8" />
+      <module name="redis-config" target="1.8" />
+      <module name="redis-utils" target="1.8" />
+      <module name="rocketmq-config" target="1.8" />
+      <module name="rocketmq-utils" target="1.8" />
+      <module name="service-registry" target="1.8" />
+      <module name="services" target="1.8" />
+      <module name="utils" target="1.8" />
+      <module name="zookeeper-config" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
